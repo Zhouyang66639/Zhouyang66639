@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T23:23:58.198Z",
+  "checkedAt": "2026-12-07T08:14:24.776Z",
   "repositories": {
     "bytedance/deer-flow": {
-      "count": 86187,
-      "checkedAt": "2026-12-06T23:23:58.198Z"
+      "count": 86205,
+      "checkedAt": "2026-12-07T08:14:24.776Z"
     },
     "loopx-project/loopx": {
-      "count": 6818,
-      "checkedAt": "2026-12-06T23:23:58.198Z"
+      "count": 6820,
+      "checkedAt": "2026-12-07T08:14:24.776Z"
     }
   }
 }
